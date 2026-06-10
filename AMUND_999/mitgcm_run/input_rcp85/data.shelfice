@@ -1,0 +1,20 @@
+# ===================================
+# | Parameters for SHELFICE package |
+# ===================================
+ &SHELFICE_PARM01
+ SHELFICEwriteState = .TRUE.,
+ SHELFICEtopoFile  = 'draft_PAS',
+ SHELFICEloadAnomalyFile  = 'pload_PAS',
+ no_slip_shelfice = .FALSE.,
+ useISOMIPTD = .FALSE.,
+ SHELFICEconserve = .TRUE.,
+ SHELFICEboundaryLayer = .TRUE.,
+ SHELFICEuseGammaFrict = .TRUE.,
+ SHELFICEadvDiffHeatFlux = .TRUE.,
+ SHELFICEselectDragQuadr = 2,
+ SHELFICEDragQuadratic = 0.0025,
+ shiCdrag = 0.008,
+ SHELFICEheatTransCoeff = 0.0008,
+ SHELFICE_transition_gamma = .TRUE.,
+ SHELFICETransGammaThickness = 50,
+ /
